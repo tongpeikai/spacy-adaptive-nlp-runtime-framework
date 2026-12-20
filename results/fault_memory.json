@@ -1,0 +1,12 @@
+{
+  "requests": 40,
+  "healthy_results": 32,
+  "failed_results": 8,
+  "recovery_rate": 1.0,
+  "order_preserved": true,
+  "failure_records": 8,
+  "elapsed_seconds": 0.02056930004619062,
+  "rss_before_bytes": 89047040,
+  "rss_after_bytes": 89874432,
+  "rss_delta_bytes": 827392
+}

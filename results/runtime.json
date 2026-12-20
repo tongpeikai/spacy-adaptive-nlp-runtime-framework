@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "baseline",
+    "docs": 31,
+    "seconds_median": 0.056590600055642426,
+    "p50_seconds": 0.056590600055642426,
+    "p95_seconds": 0.06922890001442283,
+    "p99_seconds": 0.06922890001442283,
+    "docs_per_s": 547.794156088103,
+    "peak_rss_bytes": 131944448,
+    "entity_count": 60,
+    "field_consistency": 1.0,
+    "cache_hit_rate": 0.0
+  },
+  {
+    "variant": "adaptive",
+    "docs": 31,
+    "seconds_median": 0.051439099945127964,
+    "p50_seconds": 0.051439099945127964,
+    "p95_seconds": 0.05888210004195571,
+    "p99_seconds": 0.05888210004195571,
+    "docs_per_s": 602.6544016724413,
+    "peak_rss_bytes": 132546560,
+    "entity_count": 60,
+    "field_consistency": 1.0,
+    "cache_hit_rate": 0.0
+  },
+  {
+    "variant": "adaptive_cache",
+    "docs": 31,
+    "seconds_median": 0.018517900025472045,
+    "p50_seconds": 0.018517900025472045,
+    "p95_seconds": 0.018517900025472045,
+    "p99_seconds": 0.018517900025472045,
+    "docs_per_s": 1674.0559111647851,
+    "peak_rss_bytes": 132849664,
+    "entity_count": 0,
+    "field_consistency": 1.0,
+    "cache_hit_rate": 0.8548387096774194
+  },
+  {
+    "variant": "long_boundary",
+    "docs": 45,
+    "seconds_median": 0,
+    "p50_seconds": 0,
+    "p95_seconds": 0,
+    "p99_seconds": 0,
+    "docs_per_s": 0,
+    "peak_rss_bytes": 132874240,
+    "entity_count": 0,
+    "field_consistency": 1.0,
+    "cache_hit_rate": 0.0,
+    "segments": 45,
+    "offset_recovery_rate": 1.0
+  }
+]

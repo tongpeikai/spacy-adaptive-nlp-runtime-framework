@@ -1,0 +1,9 @@
+{
+  "text_chars": 4680,
+  "windows": 40,
+  "raw_entities": 318,
+  "deduplicated_entities": 240,
+  "all_offsets_valid": true,
+  "unicode_preserved": true,
+  "overlap_removed": true
+}
