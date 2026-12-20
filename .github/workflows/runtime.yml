@@ -11,6 +11,7 @@ jobs:
       - name: Install runtime overlay
         shell: bash
         run: |
+          cd /tmp
           SITE=$(python -c "import pathlib, spacy; print(pathlib.Path(spacy.__file__).parent)")
-          cp -r spacy/runtime "$SITE/runtime"
+          cp -r "$GITHUB_WORKSPACE/spacy/runtime" "$SITE/runtime"
       - run: cd /tmp && pytest "$GITHUB_WORKSPACE/spacy/tests/runtime_test.py" -q
