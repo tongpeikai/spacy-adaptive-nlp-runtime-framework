@@ -8,6 +8,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install spacy==3.8.21 pytest hypothesis psutil
+      - run: python -m spacy download en_core_web_sm
       - name: Install runtime overlay
         shell: bash
         run: |
